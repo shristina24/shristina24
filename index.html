@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Shristina Neupane | Portfolio</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="icon" type="image/png" href="https://cdn-icons-png.flaticon.com/512/3135/3135715.png" />
+</head>
+
+<body class="bg-gray-50 text-gray-800">
+
+  <!-- ===== Navbar ===== -->
+  <header class="bg-white shadow fixed w-full z-10">
+    <nav class="container mx-auto flex justify-between items-center py-4 px-6">
+      <h1 class="text-2xl font-bold text-indigo-600">Shristina Neupane</h1>
+      <ul class="hidden md:flex space-x-6 text-gray-700 font-medium">
+        <li><a href="#home" class="hover:text-indigo-600">Home</a></li>
+        <li><a href="#about" class="hover:text-indigo-600">About</a></li>
+        <li><a href="#skills" class="hover:text-indigo-600">Skills</a></li>
+        <li><a href="#projects" class="hover:text-indigo-600">Projects</a></li>
+        <li><a href="#contact" class="hover:text-indigo-600">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- ===== Home Section ===== -->
+  <section id="home" class="h-screen flex flex-col justify-center items-center bg-gradient-to-b from-indigo-100 to-white pt-16">
+    <h2 class="text-4xl md:text-6xl font-bold mb-4 text-indigo-700">Hi, I'm Shristina Neupane 👋</h2>
+    <p class="text-lg md:text-xl text-gray-600 mb-8">A passionate Web Developer and CSIT Student</p>
+    <a href="#contact" class="bg-indigo-600 text-white px-6 py-3 rounded-full shadow hover:bg-indigo-700">Get in Touch</a>
+  </section>
+
+  <!-- ===== About Section ===== -->
+  <section id="about" class="py-20 container mx-auto px-6">
+    <h2 class="text-3xl font-semibold text-center mb-8 text-indigo-700">About Me</h2>
+    <p class="text-center max-w-2xl mx-auto text-gray-700 leading-relaxed">
+      I am a dedicated Computer Science student with a strong interest in web development.
+      I enjoy creating responsive and visually appealing websites using modern web technologies.
+      My goal is to continue learning and improving my technical skills to build meaningful digital experiences.
+    </p>
+  </section>
+
+  <!-- ===== Skills Section ===== -->
+  <section id="skills" class="py-20 bg-gray-100">
+    <div class="container mx-auto px-6">
+      <h2 class="text-3xl font-semibold text-center mb-10 text-indigo-700">Skills</h2>
+      <div class="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 gap-6 text-center">
+        <div class="bg-white shadow rounded-lg py-6 hover:shadow-md">HTML</div>
+        <div class="bg-white shadow rounded-lg py-6 hover:shadow-md">CSS</div>
+        <div class="bg-white shadow rounded-lg py-6 hover:shadow-md">Tailwind CSS</div>
+        <div class="bg-white shadow rounded-lg py-6 hover:shadow-md">JavaScript</div>
+        <div class="bg-white shadow rounded-lg py-6 hover:shadow-md">PHP</div>
+        <div class="bg-white shadow rounded-lg py-6 hover:shadow-md">Git & GitHub</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Projects Section ===== -->
+  <section id="projects" class="py-20 container mx-auto px-6">
+    <h2 class="text-3xl font-semibold text-center mb-10 text-indigo-700">Projects</h2>
+    <div class="grid md:grid-cols-3 gap-8">
+      <div class="bg-white shadow rounded-lg p-6 hover:shadow-lg">
+        <h3 class="font-semibold text-xl mb-2 text-indigo-600">Portfolio Website</h3>
+        <p class="text-gray-700 mb-4">A responsive portfolio site built using Tailwind CSS and JavaScript showcasing my skills and projects.</p>
+        <a href="#" class="text-indigo-600 hover:underline">View Project →</a>
+      </div>
+      <div class="bg-white shadow rounded-lg p-6 hover:shadow-lg">
+        <h3 class="font-semibold text-xl mb-2 text-indigo-600">Contact Form (PHP)</h3>
+        <p class="text-gray-700 mb-4">A simple PHP-based backend contact form with input validation and email functionality.</p>
+        <a href="#" class="text-indigo-600 hover:underline">View Code →</a>
+      </div>
+      <div class="bg-white shadow rounded-lg p-6 hover:shadow-lg">
+        <h3 class="font-semibold text-xl mb-2 text-indigo-600">Student Management System</h3>
+        <p class="text-gray-700 mb-4">A small web app project that manages student records and grades using HTML, CSS, JS, and PHP.</p>
+        <a href="#" class="text-indigo-600 hover:underline">View Project →</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Contact Section ===== -->
+  <section id="contact" class="py-20 bg-gray-100">
+    <div class="container mx-auto px-6">
+      <h2 class="text-3xl font-semibold text-center mb-10 text-indigo-700">Contact Me</h2>
+      <form class="max-w-xl mx-auto bg-white shadow-lg rounded-lg p-8">
+        <input type="text" placeholder="Your Name" class="w-full border border-gray-300 rounded-lg p-3 mb-4 focus:ring-2 focus:ring-indigo-500" required>
+        <input type="email" placeholder="Your Email" class="w-full border border-gray-300 rounded-lg p-3 mb-4 focus:ring-2 focus:ring-indigo-500" required>
+        <textarea placeholder="Your Message" rows="4" class="w-full border border-gray-300 rounded-lg p-3 mb-4 focus:ring-2 focus:ring-indigo-500" required></textarea>
+        <button class="bg-indigo-600 text-white px-6 py-3 rounded-lg w-full hover:bg-indigo-700">Send Message</button>
+      </form>
+    </div>
+  </section>
+
+  <!-- ===== Footer ===== -->
+  <footer class="text-center py-6 bg-indigo-600 text-white">
+    © 2025 Shristina Neupane | Built with ❤️ using Tailwind CSS
+  </footer>
+
+</body>
+</html>
